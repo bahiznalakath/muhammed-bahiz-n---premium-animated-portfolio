@@ -1,20 +1,45 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Muhammed Bahiz N - Premium Animated Portfolio
 
-# Run and deploy your AI Studio app
+A cinematic, premium animated portfolio website for Muhammed Bahiz N, Flutter Developer & Mobile Engineer. Featuring interactive canvas elements, AI recruiter assistant, scroll animations, and full-stack integration.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/5a62238d-379c-4e9a-a4ea-27b88a74dbfe
+- **Cinematic Animations**: Rich scroll-driven motion and hover states.
+- **AI Recruiter Assistant**: Interactive chat agent powered by Gemini.
+- **Interactive UI**: Custom styling with CSS and Tailwind CSS.
+- **Full-Stack Node.js/Express & Vite Integration**.
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- [Node.js](https://nodejs.org/) (v18 or higher recommended)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Run Locally
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Configure environment variables:**
+   Create a `.env.local` file (copied from `.env.example`) and set your `GEMINI_API_KEY`:
+   ```env
+   GEMINI_API_KEY="your_api_key_here"
+   ```
+
+3. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+   To run the production build:
+   ```bash
+   npm run start
+   ```
+
